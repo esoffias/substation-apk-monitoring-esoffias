@@ -3,13 +3,13 @@
 Демонстрационная веб-платформа для интеллектуального мониторинга технического состояния электрических подстанций агропромышленного комплекса (АПК). Проект показывает, как цифровые инструменты, анализ телеметрии и методы машинного обучения могут использоваться для наблюдения за электротехническими параметрами, выявления отклонений и планирования технического обслуживания.
 
 <p align="center">
-  <a href="https://substation-apk-monitoring-esoffias.streamlit.app/">
+  <a href="https://substation-apk-monitoring-esoffias.onrender.com">
     <strong>ОТКРЫТЬ РАБОТАЮЩУЮ ПЛАТФОРМУ</strong>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://substation-apk-monitoring-esoffias.streamlit.app/">Демонстрационная версия на Streamlit</a>
+  <a href="https://substation-apk-monitoring-esoffias.onrender.com">Рабочая версия на Render</a>
   ·
   <a href="https://github.com/esoffias/substation-apk-monitoring-esoffias">Исходный код на GitHub</a>
 </p>
